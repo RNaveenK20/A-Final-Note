@@ -13,8 +13,8 @@ const people = [
   { id: 10, name: 'Ganesh', message: 'Hi Ganesh Anna ❤️, Thank you for being more than just a technical lead to me. I’m truly grateful for all the guidance, advice, and support you’ve given me, both professionally and personally. I’m glad we became good friends beyond work. ❤️ Always take care of your health and happiness, no matter how busy life gets. And hey, don’t forget me when life takes us in different directions! Keep in touch and keep being the amazing person you are. Thank you for everything! 😊❤️', displayOrder: 10, isActive: true },
   { id: 12, name: 'Padmini', message: 'Hi Padmini Akka ❤️, You were the very first person I reported to when I started my journey in testing, and I’m genuinely grateful to have had you as my first QA senior. You guided me through my initial days, stood by me whenever issues came up, and helped me learn so many things about the work and how to handle situations. I’ll always remember the support and care you showed me during that phase. Even after I moved from testing to development, our connection didn’t change. From discussing work-related issues to arguing over silly things like siblings, we’ve shared some really nice moments! 😂❤️ More than just a senior, you’ve become a good friend, and I truly appreciate your caring and kind-hearted nature. Always take good care of your health and never forget to take time for yourself. Keep smiling and stay the same kind-hearted person you are. Even though I’m leaving the company, I really hope we never lose the bond we’ve built. Let’s stay in touch, meet whenever we could. Thank you for being my first QA senior, a wonderful guide, and eventually a good friend. I’ll always be grateful to have started my journey with someone like you. Wishing you nothing but happiness, good health, and success in everything you do. Take care, Akka. You’ll always be someone special in my journey! ❤️🫂.', displayOrder: 12, isActive: true },
   { id: 13, name: 'Bhuvi', message: 'Hi Bhuvi Akka ❤️, Even though we were part of different projects, I\'m really glad we got to know each other and became good friends. I always enjoyed the little moments we shared during work, lunch, and tea breaks. More than that, I appreciate the way you always look out for the people around you and make sure everyone is doing okay. That\'s something I genuinely admire about you. I’ve also learned a lot from you, especially about the work environment, taking responsibility, and how to handle things at work. Thank you for sharing your experience and guiding me whenever needed. Even though I\'m leaving the company, I hope we stay in touch just like before. Let\'s not lose this friendship and make time to catch up whenever possible. Akka, please always prioritise your health and take good care of yourself. Wishing you lots of happiness, good health, and success in everything ahead. Keep being the caring and wonderful person you are! ❤️🫂', displayOrder: 13, isActive: true },
-  { id: 14, name: 'Sathya', message: 'I am grateful for the teamwork and the memories we built one day at a time.', displayOrder: 14, isActive: true },
-  { id: 15, name: 'Uma', message: 'Thank you for your kindness and for making this chapter feel so welcoming and meaningful.', displayOrder: 15, isActive: true },
+  { id: 14, name: 'Sathya', message: 'Hi Sathya Anna ❤️, We met during our first project, but got to know each other better while working together on the second one. It was really nice working with you, Anna. I truly appreciate the way you guided me in analysing tasks and understanding things better especially on business perspective. You\'re someone who genuinely helps others learn and grow, and I’m glad I got the opportunity to work with you. Let\'s definitely stay in touch. Wishing you lots of success and the very best for your future. Take care, Anna! ❤️🫂', displayOrder: 14, isActive: true },
+  { id: 15, name: 'Uma', message: 'Hi Uma ❤️, Even though we got the opportunity to work together only recently, I\'m really glad we did. You helped me understand things better, encouraged me to keep learning, and shared your ideas and experiences that gave me new perspectives. I truly appreciate how supportive you have been and how you always encourage others to explore and learn new things. It was short, but definitely a good experience working with you. Let\'s stay in touch! Take care of yourself, and wishing you lots of happiness and success in everything ahead. 😊', displayOrder: 15, isActive: true },
   { id: 16, name: 'Nirmal', message: 'Hi Nirmal Anna ❤️, We first met when I joined the initial project, but you’ve always been more like a brother than just a colleague. I’m truly grateful for all the things you’ve taught me, the experiences you’ve shared, and the guidance you’ve given me along the way. Our discussions, sharing knowledge, and even the lessons from the challenges you faced have helped me learn a lot and avoid mistakes. I genuinely admire how knowledgeable and helpful you are and how you always make time for others. We’ll always stay in touch. Take good care of your health, Anna, and keep being the nicest person you are. Wishing you lots of happiness and success ahead. Please convey my wishes to Kalai Akka as well. Both of you take care! ❤️🫂', displayOrder: 16, isActive: true },
   { id: 17, name: 'Kathir', message: 'Hi Kathir Bro ❤️, We first met in our initial project and continued our journey together in the second project as well. I’m really glad I got the opportunity to work with you. You’ve helped me learn so much about the project, understand how the system actually works, and most importantly, how to approach problems and think through the right solutions. There are so many things I’ve learned from you, and I truly appreciate the time you took to explain things and help me whenever I needed it. More than a senior developer or colleague, you’ve always been like a good brother to me. Your knowledge, willingness to help others, and the way you share what you know are things I genuinely admire. Even though I’m leaving the company, I’m definitely not leaving behind the bond we’ve built. I’ll always remember you, Bro, and I hope we stay in touch and catch up whenever possible. Thank you for all the guidance, support, and everything you’ve taught me. Wishing you continued success and happiness in everything ahead. And please convey my regards to Sowmi Akka as well. Ask her how she’s doing, and wish her lots of happiness and good health from my side too. Both of you take care! ❤️🫂', displayOrder: 17, isActive: true },
   { id: 18, name: 'Kanaga', message: 'Hi Dhara ❤️, Honestly, I don’t even know where to start. You came into my life as a colleague, but somewhere along the way, you became so much more than that. You’ve become one of my dearest person, someone I genuinely don’t want to lose. I know I’ve changed a lot as a person, and you’ve been a big part of that. You’ve taught me so many things, guided me whenever I felt lost, stood up for me, and cared for me in ways I’ll always remember. Having you by my side has made so many things easier, and I’m genuinely grateful that life brought us together. Even though things might change. Just like you’ve been there for me, I want you to know that I’ll always be there for you too, whenever you need me. I hope we keep growing together, supporting each other’s dreams, celebrating our little wins, and making each other proud in both our careers and lives. And Dhara, one thing I really want you to remember is to take care of yourself. Don’t get so caught up in work and responsibilities that you forget about your own health and happiness. You matter a lot to me, and I genuinely want to see you happy, healthy, and doing well in life. Thank you for coming into my life and becoming someone so special to me. No matter where life takes us, I hope we always find our way back to each other. You’ll always be one of my favorite people, and that’s something I never want to change. ❤️🫂', displayOrder: 18, isActive: true },
@@ -74,3 +74,37 @@ themeToggle.addEventListener('click', () => {
 updateThemeToggle();
 document.querySelector('#year').textContent = new Date().getFullYear();
 loadData().then(renderCards).catch(() => { grid.textContent = 'Unable to load the messages right now.'; });
+
+if (matchMedia('(hover: hover) and (pointer: fine)').matches && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const pointerGlow = document.createElement('div');
+  pointerGlow.className = 'pointer-glow';
+  pointerGlow.setAttribute('aria-hidden', 'true');
+  document.body.append(pointerGlow);
+
+  let lastSpark = 0;
+  let lastX = 0;
+  let lastY = 0;
+  let hideTimer;
+  document.addEventListener('pointermove', event => {
+    pointerGlow.style.left = `${event.clientX}px`;
+    pointerGlow.style.top = `${event.clientY}px`;
+    pointerGlow.classList.add('is-visible');
+    clearTimeout(hideTimer);
+    hideTimer = setTimeout(() => pointerGlow.classList.remove('is-visible'), 450);
+
+    const now = performance.now();
+    const distance = Math.hypot(event.clientX - lastX, event.clientY - lastY);
+    if (distance > 22 && now - lastSpark > 45) {
+      const spark = document.createElement('span');
+      spark.className = 'pointer-spark';
+      spark.setAttribute('aria-hidden', 'true');
+      spark.style.left = `${event.clientX + (Math.random() - .5) * 12}px`;
+      spark.style.top = `${event.clientY + (Math.random() - .5) * 12}px`;
+      document.body.append(spark);
+      spark.addEventListener('animationend', () => spark.remove(), { once: true });
+      lastSpark = now;
+      lastX = event.clientX;
+      lastY = event.clientY;
+    }
+  }, { passive: true });
+}
