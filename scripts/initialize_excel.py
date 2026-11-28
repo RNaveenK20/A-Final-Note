@@ -2,7 +2,7 @@ from pathlib import Path
 from openpyxl import Workbook, load_workbook
 from openpyxl.styles import Alignment, Font
 
-NAMES = ["Praveen Athanki", "Karthikeyen Mani", "Ashok Kumar Babu", "Subbu", "Sathish", "Naveen M", "Vinod Chanda", "Aparna", "Sneha", "Ganesh", "Arul Selvan", "Padmini", "Bhuvi", "Sathya", "Uma", "Nirmal", "Kathir", "Kanaga", "Niranjana", "Raj Vishnu", "Aswathi", "Pavithran", "Manohar", "Sai", "Srinivas", "Tharun M QA", "Tharun M", "Sanjay", "Srivathsan", "Gokul", "Sayanthika", "Dhanusri", "Vignesh", "Tamilselvan"]
+NAMES = ["Praveen Athanki", "Karthikeyen Mani", "Ashok Kumar Babu", "Subbu", "Sathish", "Naveen Kumar M", "Vinod Chanda", "Aparna", "Sneha", "Ganesh", "Arul Selvan", "Padmini", "Bhuvi", "Sathya", "Uma", "Nirmal", "Kathir", "Kanaga", "Niranjana", "Raj Vishnu", "Aswathi", "Pavithran", "Manohar", "Sai", "Srinivas", "Tharun M QA", "Tharun M", "Sanjay", "Srivathsan", "Gokul", "Sayanthika", "Dhanusri", "Vignesh", "Tamilselvan"]
 
 
 def initialize_workbook(path=None):
