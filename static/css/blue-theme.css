@@ -64,3 +64,57 @@ body::after{content:"";position:fixed;z-index:100;inset:0;pointer-events:none;ba
 
 /* Load normally: reserve motion for deliberate card and modal interactions. */
 body::after{display:none}.nav,.hero .eyebrow,.hero h1,.hero-copy,.hero .button,.scroll-cue{animation:none}
+
+/* User selected dark palette. */
+:root[data-theme="dark"]{--ink:#edf5fb;--plum:#a9d1ec;--wine:#9bc8e6;--rose:#78aeca;--blush:#1d3a54;--cream:#0d1c2d;--gold:#e4c077;--muted:#afc4d4;--line:rgba(159,204,233,.2);--shadow:0 24px 50px rgba(0,0,0,.3)}
+:root[data-theme="dark"] body{background:#0d1c2d;background-image:none;color:var(--ink)}
+:root[data-theme="dark"] .nav{background:linear-gradient(to bottom,rgba(13,28,45,.97),rgba(13,28,45,.8),transparent)}
+:root[data-theme="dark"] .brand{color:#fff}
+:root[data-theme="dark"] .nav nav a{color:#b7cada}
+:root[data-theme="dark"] .hero{background:radial-gradient(circle at 78% 28%,#234967 0,transparent 19rem),radial-gradient(circle at 85% 70%,#1d3858 0,transparent 17rem),linear-gradient(120deg,#0d1c2d 0%,#10263a 52%,#152d46 100%)}
+:root[data-theme="dark"] .hero::before{border-color:rgba(144,194,225,.22);box-shadow:0 0 0 16px rgba(144,194,225,.07),0 0 0 34px rgba(144,194,225,.05)}
+:root[data-theme="dark"] .journey,:root[data-theme="dark"] .mates{background:#102338}
+:root[data-theme="dark"] .timeline b{background:#102338}
+:root[data-theme="dark"] .timeline h3,:root[data-theme="dark"] .memory-grid h3{color:#d5eafb}
+:root[data-theme="dark"] .meaning{background:linear-gradient(135deg,#193b59,#234a6a 60%,#193b59)}
+:root[data-theme="dark"] .memories{background:linear-gradient(180deg,#162f47,#0d1c2d)}
+:root[data-theme="dark"] .memory-grid article{background:rgba(31,62,88,.72);border-color:rgba(155,200,230,.18)}
+:root[data-theme="dark"] .memory-grid article:first-child,:root[data-theme="dark"] .memory-grid article:nth-child(5){background:linear-gradient(145deg,#1b3d59,#142d46)}
+:root[data-theme="dark"] .memory-grid article:hover{background:#234863}
+:root[data-theme="dark"] .mate-card,:root[data-theme="dark"] .mate-card:hover,:root[data-theme="dark"] .mate-card:focus-visible{background:linear-gradient(145deg,#1b3d59,#142d46);border-color:rgba(157,203,232,.3);color:#e4f2fb}
+:root[data-theme="dark"] .mate-card:hover,:root[data-theme="dark"] .mate-card:focus-visible{box-shadow:0 24px 42px rgba(0,0,0,.38)}
+:root[data-theme="dark"] .mate-card::after{background:linear-gradient(115deg,transparent 39%,rgba(150,202,235,.2) 50%,transparent 61%)}
+:root[data-theme="dark"] .thanks{background:radial-gradient(circle,#193d5a 0,transparent 27rem),#0e2033}
+:root[data-theme="dark"] .goodbye{background:radial-gradient(circle at 50% 0,#234967 0,transparent 25rem),#091624}
+:root[data-theme="dark"] footer{background:#07111d;color:#bdd0df}
+:root[data-theme="dark"] .modal{background:#112941;color:var(--ink)}
+:root[data-theme="dark"] input,:root[data-theme="dark"] textarea{background:#0c2034;color:#edf5fb;border-color:rgba(155,200,230,.28)}
+:root[data-theme="dark"] .theme-toggle{background:#193b59;color:#edf5fb;border-color:rgba(159,204,233,.35)}
+
+/* Refined midnight and sapphire palette for dark mode. */
+:root[data-theme="dark"]{--ink:#edf3ff;--plum:#315b99;--wine:#a8c4ff;--rose:#7d9fe8;--blush:#1b3154;--cream:#0b1426;--gold:#e5c98a;--muted:#aab9d4;--line:rgba(157,186,236,.2);--shadow:0 24px 50px rgba(0,0,0,.38)}
+:root[data-theme="dark"] body{background:#0b1426}
+:root[data-theme="dark"] .nav{background:linear-gradient(to bottom,rgba(11,20,38,.98),rgba(11,20,38,.84),transparent)}
+:root[data-theme="dark"] .nav nav a{color:#b5c5e1}
+:root[data-theme="dark"] .nav nav a:hover{color:#edf3ff}
+:root[data-theme="dark"] .hero{background:radial-gradient(circle at 78% 28%,#243c68 0,transparent 19rem),radial-gradient(circle at 85% 70%,#1a2d50 0,transparent 17rem),linear-gradient(120deg,#0b1426 0%,#101e37 52%,#182b4b 100%)}
+:root[data-theme="dark"] .hero::before{border-color:rgba(145,177,239,.26);box-shadow:0 0 0 16px rgba(145,177,239,.07),0 0 0 34px rgba(145,177,239,.045)}
+:root[data-theme="dark"] .journey,:root[data-theme="dark"] .mates{background:#101d33}
+:root[data-theme="dark"] .timeline b{background:#101d33}
+:root[data-theme="dark"] .timeline h3,:root[data-theme="dark"] .memory-grid h3{color:#d8e5ff}
+:root[data-theme="dark"] .meaning{background:linear-gradient(135deg,#172747,#213b66 60%,#172747)}
+:root[data-theme="dark"] .memories{background:linear-gradient(180deg,#152440,#0b1426)}
+:root[data-theme="dark"] .memory-grid article{background:rgba(26,45,78,.78);border-color:rgba(157,186,236,.2)}
+:root[data-theme="dark"] .memory-grid article:first-child,:root[data-theme="dark"] .memory-grid article:nth-child(5){background:linear-gradient(145deg,#1b3154,#142540)}
+:root[data-theme="dark"] .memory-grid article:hover{background:#243d68}
+:root[data-theme="dark"] .mate-card,:root[data-theme="dark"] .mate-card:hover,:root[data-theme="dark"] .mate-card:focus-visible{background:linear-gradient(145deg,#1b3154,#142540);border-color:rgba(157,186,236,.3);color:#edf3ff}
+:root[data-theme="dark"] .mate-card::after{background:linear-gradient(115deg,transparent 39%,rgba(164,194,255,.22) 50%,transparent 61%)}
+:root[data-theme="dark"] .thanks{background:radial-gradient(circle,#1e3761 0,transparent 27rem),#0d192e}
+:root[data-theme="dark"] .goodbye{background:radial-gradient(circle at 50% 0,#263f6c 0,transparent 25rem),#080f1e}
+:root[data-theme="dark"] footer{background:#070d19;color:#b7c5dd}
+:root[data-theme="dark"] .modal{background:#13233e;color:var(--ink)}
+:root[data-theme="dark"] input,:root[data-theme="dark"] textarea{background:#0c192d;color:#edf3ff;border-color:rgba(157,186,236,.28)}
+:root[data-theme="dark"] .theme-toggle{background:#172747;color:#edf3ff;border-color:rgba(157,186,236,.35)}
+:root[data-theme="dark"]{--plum:#b7cbf6}
+:root[data-theme="dark"] .button,:root[data-theme="dark"] .button:hover{background:#365d9c;border-color:#365d9c;color:#fff}
+:root[data-theme="dark"] .modal h2,:root[data-theme="dark"] .modal h3,:root[data-theme="dark"] .modal .close,:root[data-theme="dark"] .comment b{color:#c6d8ff}
