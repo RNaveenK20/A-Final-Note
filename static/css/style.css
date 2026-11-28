@@ -16,3 +16,4 @@
 :root:not([data-theme="dark"]) .pointer-glow{width:132px;height:132px;background:radial-gradient(circle,rgba(55,115,184,.2) 0,rgba(92,151,210,.13) 34%,rgba(201,165,92,.07) 55%,transparent 74%)}
 :root:not([data-theme="dark"]) .pointer-glow::after{border-color:rgba(57,111,173,.4);box-shadow:0 0 22px rgba(65,129,194,.2)}
 :root:not([data-theme="dark"]) .pointer-spark{background:linear-gradient(145deg,#e1b75e,#467eb7);box-shadow:none;filter:drop-shadow(0 0 3px rgba(64,119,179,.55)) drop-shadow(0 0 8px rgba(201,165,92,.45))}
+.goodbye-mascot{display:block;width:min(220px,65vw);height:auto;margin:0 auto 2rem;border-radius:18px;border:1px solid rgba(255,255,255,.18);box-shadow:0 14px 38px rgba(0,0,0,.22)}
