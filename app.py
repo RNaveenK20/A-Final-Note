@@ -9,7 +9,7 @@ from scripts.initialize_excel import initialize_workbook
 BASE_DIR = Path(__file__).resolve().parent
 WORKBOOK_PATH = BASE_DIR / "data" / "FarewellData.xlsx"
 SHEET_NAME = "FarewellData"
-KNOWN_NAMES = {'Praveen Athanki', 'Karthikeyen Mani', 'Ashok Kumar Babu', 'Subbu', 'Deepthi', 'Sathish', 'Naveen Kumar M', 'Aparna', 'Sneha', 'Ganesh', 'Padmini', 'Bhuvi', 'Sathya', 'Uma', 'Nirmal', 'Kathir', 'Kanaga Dhara', 'Niranjana', 'Raj Vishnu', 'Aswathi', 'Pavithran', 'Manohar', 'Sai Prasad', 'Srinivas', 'Tharun M QA', 'Tharun M', 'Sanjay', 'Srivathsan', 'Gokul', 'Sayanthika'}
+KNOWN_NAMES = {'Praveen Athanki', 'Karthikeyen Mani', 'Ashok Kumar Babu', 'Subbu', 'Deepthi', 'Sathish', 'Naveen Kumar M', 'Aparna', 'Sneha', 'Ganesh', 'Padmini', 'Bhuvi', 'Sathya', 'Baskar Selvaraj', 'Uma', 'Nirmal', 'Kathir', 'Kanaga Dhara', 'Niranjana', 'Sneha R', 'Raj Vishnu', 'Aswathi', 'Pavithran', 'Manohar', 'Sai Prasad', 'Srinivas', 'Tharun M QA', 'Tharun M', 'Sanjay', 'Srivathsan', 'Gokul', 'Sayanthika', 'Dhanusri'}
 excel_lock = Lock()
 liked_visitors = set()
 
