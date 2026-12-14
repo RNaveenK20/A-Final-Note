@@ -11,6 +11,12 @@
 @media(hover:none),(pointer:coarse){.pointer-glow,.pointer-spark{display:none}}
 @media(prefers-reduced-motion:reduce){.pointer-glow,.pointer-spark{display:none}}
 
+/* Keep primary navigation available on compact screens. */
+.menu-toggle{display:none;flex:none;align-items:center;justify-content:center;width:2.65rem;height:2.65rem;border:1px solid var(--line);border-radius:50%;background:var(--cream);color:var(--ink);font:700 1.1rem/1 "DM Sans",sans-serif;cursor:pointer}
+.menu-toggle:hover{border-color:var(--wine);color:var(--wine)}
+.menu-toggle:focus-visible,.nav nav a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media(max-width:760px){.menu-toggle{display:inline-flex}.nav nav.is-open{position:absolute;top:calc(100% - .15rem);left:1rem;right:1rem;display:flex;flex-direction:column;gap:.15rem;padding:.55rem;border:1px solid var(--line);border-radius:14px;background:var(--cream);box-shadow:0 16px 34px rgba(0,0,0,.2);letter-spacing:.06em}.nav nav.is-open a{padding:.75rem .85rem;border-radius:9px;color:var(--ink)}.nav nav.is-open a:hover,.nav nav.is-open a:focus-visible{background:var(--blush);color:var(--wine)}}
+
 .pointer-spark{width:8px;height:8px;border-radius:0;clip-path:polygon(50% 0%,61% 36%,100% 50%,61% 64%,50% 100%,39% 64%,0% 50%,39% 36%)}
 @keyframes pointer-spark-drift{0%{opacity:.95;transform:translate(-50%,-50%) rotate(0deg) scale(.45)}35%{opacity:1;transform:translate(-50%,-62%) rotate(22deg) scale(1.15)}100%{opacity:0;transform:translate(-50%,-125%) rotate(48deg) scale(.15)}}
 :root:not([data-theme="dark"]) .pointer-glow{width:132px;height:132px;background:radial-gradient(circle,rgba(55,115,184,.2) 0,rgba(92,151,210,.13) 34%,rgba(201,165,92,.07) 55%,transparent 74%)}
