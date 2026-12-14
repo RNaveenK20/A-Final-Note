@@ -38,6 +38,9 @@ const people = [
 ];
 
 const grid = document.querySelector('#mateGrid');
+const navHeader = document.querySelector('.nav');
+const mainNavigation = document.querySelector('#mainNavigation');
+const menuToggle = document.querySelector('#menuToggle');
 const backdrop = document.querySelector('#modalBackdrop');
 const modalName = document.querySelector('#modalName');
 const modalMessage = document.querySelector('#modalMessage');
@@ -56,9 +59,18 @@ function renderCards() { people.filter(p => p.isActive).sort((a,b) => a.displayO
 function renderComments(comments) { list.replaceChildren(); if (!comments.length) { const empty = document.createElement('p'); empty.className = 'empty'; empty.textContent = 'Be the first to leave a memory.'; list.append(empty); return; } comments.forEach(comment => { const item = document.createElement('article'); item.className = 'comment'; const name = document.createElement('b'); name.textContent = comment.name; const message = document.createElement('p'); message.textContent = comment.text; item.append(name, message); list.append(item); }); }
 async function openModal(person, button) { opener = button; selected = person; await loadData(); const interaction = data.get(person.name) || {like:0,comments:[]}; modalName.textContent = person.name.toUpperCase(); modalMessage.textContent = person.message; likeCount.textContent = `♡ ${interaction.like} ${interaction.like === 1 ? 'Like' : 'Likes'}`; renderComments(interaction.comments); backdrop.hidden = false; document.body.style.overflow = 'hidden'; document.querySelector('#closeModal').focus(); }
 function closeModal() { backdrop.hidden = true; document.body.style.overflow = ''; form.reset(); document.querySelector('#formStatus').textContent = ''; if(opener) opener.focus(); }
+function setNavigationOpen(isOpen, returnFocus = false) {
+  mainNavigation.classList.toggle('is-open', isOpen);
+  menuToggle.setAttribute('aria-expanded', String(isOpen));
+  menuToggle.setAttribute('aria-label', isOpen ? 'Close navigation menu' : 'Open navigation menu');
+  if (returnFocus) menuToggle.focus();
+}
+menuToggle.addEventListener('click', () => setNavigationOpen(!mainNavigation.classList.contains('is-open')));
+mainNavigation.querySelectorAll('a').forEach(link => link.addEventListener('click', () => setNavigationOpen(false)));
+document.addEventListener('click', event => { if (!navHeader.contains(event.target)) setNavigationOpen(false); });
 document.querySelector('#closeModal').addEventListener('click', closeModal);
 backdrop.addEventListener('click', event => { if (event.target === backdrop) closeModal(); });
-document.addEventListener('keydown', event => { if (event.key === 'Escape' && !backdrop.hidden) closeModal(); });
+document.addEventListener('keydown', event => { if (event.key === 'Escape') { if (!backdrop.hidden) closeModal(); else if (mainNavigation.classList.contains('is-open')) setNavigationOpen(false, true); } });
 document.querySelector('#likeButton').addEventListener('click', async () => { if (!selected) return; const response = await fetch('/like', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({name:selected.name, visitorId})}); const result = await response.json(); if(result.success) { const current = data.get(selected.name); current.like = result.like; likeCount.textContent = `♡ ${result.like} ${result.like === 1 ? 'Like' : 'Likes'}`; } else { document.querySelector('#formStatus').textContent = result.error || 'Unable to record your like.'; } });
 text.addEventListener('input', () => counter.textContent = `${text.value.length} / 500`);
 form.addEventListener('submit', async event => { event.preventDefault(); const status = document.querySelector('#formStatus'); const commenterName = document.querySelector('#commenterName').value.trim(); const comment = text.value.trim(); if (!commenterName || !comment) { status.textContent = 'Please complete both fields.'; return; } const response = await fetch('/comment', {method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:selected.name, commenterName, comment})}); const result = await response.json(); if (!result.success) { status.textContent = result.error || 'Unable to save your message.'; return; } const current = data.get(selected.name); current.comments.push({name:commenterName,text:comment}); renderComments(current.comments); form.reset(); counter.textContent = '0 / 500'; status.textContent = 'Your message has been saved.'; });
